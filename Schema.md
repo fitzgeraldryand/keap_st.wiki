@@ -3,7 +3,7 @@
 ## `users`
 
 | column name | data type | details |
-| ----------- | --------- | ------- |
+| :---------- | :-------: | ------: |
 | id | integer | not null, **primary key** |
 | username | string | not null, indexed|
 | email | string | not null, indexed, unique |
@@ -19,7 +19,7 @@
 
 ## `notes`
 | column name | data type | details |
-| ----------- | --------- | ------- |
+| :---------- | :-------: | ------: |
 | id | integer | not null, **primary key** |
 | author_id | integer | not null, indexed, **foreign key**|
 | title | string | not null |
@@ -32,7 +32,7 @@
 
 ## `labels`
 | column name | data type | details |
-| ----------- | --------- | ------- |
+| :---------- | :-------: | ------: |
 | id | integer | not null, **primary key** |
 | name | string | not null |
 | created_at | datetime | not null |
@@ -40,7 +40,7 @@
 
 ## `labellings`
 | column name | data type | details |
-| ----------- | --------- | ------- |
+| :---------- | :-------: | ------: |
 | id | integer | not null, **primary key** |
 | label_id | integer | not null, indexed, **foreign key**|
 | note_id | integer | not null, indexed, **foreign key**|
