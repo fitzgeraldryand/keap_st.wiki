@@ -6,8 +6,7 @@
       users: { 
          1: {
             id: 1,
-            username: "brettkavanaugh",
-            img_id: 1    
+            username: "brettkavanaugh"
          }
       },
 
@@ -112,15 +111,13 @@
          1: {
             id: 1,
             imageId: 1,
-            imageableId: 1,
-            imageable_type: "User",
+            noteId: 1,
          },
 
          2: {
             id: 2,
             imageId: 2,
-            imageableId: 1,
-            imageable_type: "Note",
+            noteId: 1
          }
       },
 
