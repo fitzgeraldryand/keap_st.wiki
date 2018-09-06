@@ -1,11 +1,11 @@
 ## Frontend Routes and Components
 
-Our components are organized as follows:
+Our basic components are organized as follows:
 
 * Root
   * App
    
-The session route render components in the App component
+The session routes render components in the App component
 
 * /
   * Login Session Form
@@ -15,22 +15,18 @@ The session route render components in the App component
 Upon login, we add the following components into the App: 
 
 * NavBar 
-* Sidebar
+* SideBar
 * (main component goes here)
 * Footer
 
-The remaining routes, defined in App, will render components between NavBar and Footer.
+The remaining routes, defined in App, render components between NavBar, SideBar, and Footer.
 
-* /feed
+* /home
   * NoteIndex
   * NoteIndexItem
-* /users/:userId
-  * ProfileComponent
-  * ChirpIndex
-  * ChirpIndexItem
-* /chirps/new
-  * ChirpForm
-* /chirps/:chirpId
-  * ChirpShow
-* /chirps/:chirpId/edit
-  * ChirpForm
+  * NewNote
+* /notes/:note_id/edit
+  * NoteEdit
+* /search
+  * AttributesIndex
+  * AttributesIndexItem
