@@ -50,3 +50,24 @@
 * index on [:tag_id, :note_id], unique:true
 * tag_id references tag
 * note_id references note
+
+## `images`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, **primary key** |
+| url | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## `imagings`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, **primary key** |
+| image_id | integer | not null, indexed, **foreign key**|
+| note_id | integer | not null, indexed, **foreign key**|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on [:image_id, :note_id], unique:true
+* tag_id references tag
+* note_id references image
