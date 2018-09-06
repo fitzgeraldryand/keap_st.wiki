@@ -64,7 +64,7 @@
          2: {
             id: 2,
             name: "awesome"
-         },
+         }
 
       taggings: {
          1: {
@@ -76,19 +76,19 @@
          2: {
             id: 2,
             tagId: 1,
-            noteId: 5,
+            noteId: 5
          },
 
          3: {
             id: 3,
             tagId: 2,
-            noteId: 2,
+            noteId: 2
           },
       
          4: {
             id: 4,
             tagId: 2,
-            noteId: 3,
+            noteId: 3
          }
       },
 
