@@ -3,10 +3,14 @@
 {
    entities: {
 
-      currentUser: {
+      users: {
       },
 
       notes: {
+         1: {
+            id: 1,
+            title: Note,
+            body: Note body,
       },
 
       tags: {
@@ -45,6 +49,7 @@
    },
 
    session: {
+      current_user: 1
    },
 
    errors: {
