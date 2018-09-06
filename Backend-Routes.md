@@ -4,17 +4,19 @@
 
 ## API Endpoints
 
+`## Users`
+
 `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
 
 `POST /api/users` - sign up
 
-## Session
+`## Session`
 
 `POST /api/session` - log in
 
 `DELETE /api/session` - log out
 
-## Notes
+`## Notes`
 
 `GET /api/notes` - returns all notes
 
@@ -26,13 +28,13 @@
 
 `DELETE /api/notes/:note_id` - removes a note
 
-## Labels
+`## Labels`
 
 `POST /api/notes/:note_id/labels` - labels a note
 
 `DELETE /api/notes/:note_id/labels` - removes label from note
 
-## Images
+`## Images`
 
 `POST /api/notes/:note_id/images` - adds image to note
 
