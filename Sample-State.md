@@ -77,19 +77,22 @@
             tagId: 2,
             noteId: 3,
          }
+      },
+
+      ui: {
+         saving: true/false,
+      },
+
+      session: {
+         current_user: 1
+      },
+
+      errors: {
+         login: ["Incorrect username/password. Please try again."],
+         notes: ["Title can't be blank."],
+         notebooks: ["Notebook must have title."],
+         tags: ["Tag name can't be blank."]
       }
-   },
-
-   ui: {
-      saving: true/false,
-      
-   },
-
-   session: {
-      current_user: 1
-   },
-
-   errors: {
    }
 }
 
