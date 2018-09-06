@@ -1,11 +1,7 @@
 ```json
 {
 entities: {
-users: {
 }
-},
-   
-
 }
 
 
