@@ -17,37 +17,36 @@
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
+         },
          2: {
             id: 2,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
+         },
          3: {
             id: 3,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
+         },
          4: {
             id: 4,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
+         },
          5: {
             id: 5,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
+         },
          6: {
             id: 6,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time)
-            },
          }
       },
 
