@@ -90,7 +90,6 @@
       errors: {
          login: ["Incorrect username/password. Please try again."],
          notes: ["Title can't be blank."],
-         notebooks: ["Notebook must have title."],
          tags: ["Tag name can't be blank."]
       }
    }
