@@ -51,7 +51,14 @@
       },
 
       tags: {
-      },
+         1: {
+            id: 1,
+            name: "cool"
+         },
+         2: {
+            id: 2,
+            name: "awesome"
+         },
 
       taggings: {
          1: {
@@ -81,6 +88,7 @@
 
       ui: {
          saving: true/false,
+         searching: true/false
       },
 
       session: {
