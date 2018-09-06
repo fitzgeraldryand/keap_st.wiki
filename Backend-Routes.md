@@ -1,1 +1,33 @@
-Backend Routes
+## HTML
+
+`GET / StaticPagesController#root`
+
+## API Endpoints
+
+`GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+
+`POST /api/users` - sign up
+
+## Session
+
+`POST /api/session` - log in
+
+`DELETE /api/session` - log out
+
+## Notes
+
+`GET /api/notes` - returns all notes
+
+`GET /api/notes/:note_id` - returns note
+
+`POST /api/notes` - creates a note
+
+`PATCH /api/notes/:note_id` - edits a note
+
+`DELETE /api/notes/:note_id` - removes a note
+
+## Labels
+
+`POST /api/notes/:note_id/labels` - labels a note
+
+`DELETE /api/notes/:note_id/labels` - removes label from note
