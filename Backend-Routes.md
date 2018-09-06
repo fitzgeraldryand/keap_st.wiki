@@ -31,3 +31,9 @@
 `POST /api/notes/:note_id/labels` - labels a note
 
 `DELETE /api/notes/:note_id/labels` - removes label from note
+
+## Images
+
+`POST /api/notes/:note_id/images` - adds image to note
+
+`DELETE /api/notes/:note_id/images` - removes image from note
