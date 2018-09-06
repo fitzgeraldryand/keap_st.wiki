@@ -3,10 +3,11 @@
 {
    entities: {
 
-      users: {
-        1: {
-           id: 1,
-           username: "brettkavanaugh"
+      users: { 
+         1: {
+            id: 1,
+            username: "brettkavanaugh",
+            img_url: "google.com"     
       }
       },
 
