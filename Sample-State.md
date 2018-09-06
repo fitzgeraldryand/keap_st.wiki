@@ -1,46 +1,182 @@
 {
   entities: {
-    notes: {
+
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        labellings: [11, 25]
+        username: "peterparker",
+        notebookIds: [1,4]
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        labellings: []
+        username: "tonystark",
+        notebookIds: [2,3]
+      }
+    },
+
+    notebooks: {
+      1: {
+        id: 1,
+        title: "Webshooter",
+        userId: 1,
+        noteIds: [1,5]
+      },
+      2: {
+        id: 2,
+        title: "Suit Parts",
+        userId: 2,
+        noteIds: [2,3]
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        labellings: [25]
+        title: "Jarvis AI",
+        userId: 2,
+        noteIds: [4]
+      },
+      4: {
+        id: 4,
+        title: "Web formula",
+        userId: 1,
+        noteIds: [6]
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+
+    notes: {
+      1: {
+        id: 1,
+        title: "Improvements",
+        body: "I need to improve my webshooter!",
+        userId: 1,
+        notebookId: 1,
+        tagIds: [1]
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        title: "Flight Stabilizer",
+        body: "didn't balance the weight properly",
+        userId: 2,
+        notebookId: 2,
+        tagIds: [2,4]
+      },
+      3: {
+        id: 3,
+        title: "Thrust Capacity",
+        body: "1% was too much...",
+        userId: 2,
+        notebookId: 3,
+        tagIds: [2,4]
+      },
+      4: {
+        id: 4,
+        title: "Jarvis AI",
+        body: "At your service sir",
+        userId: 2,
+        notebookId: 3,
+        tagIds: [2,3]
+      },
+      5: {
+        id: 5,
+        title: "Web ideas",
+        body: "taser web, web grenade...",
+        userId: 1,
+        notebookId: 1,
+        tagIds: [1]
+      },
+      6: {
+        id: 6,
+        title: "Secret formula",
+        body: "Spider silk: 3,142 Newtons...",
+        userId: 1,
+        notebookId: 4,
+        tagIds: [1,5]
       }
-    }
-  },
+    },
+
+    tags: {
+      1: {
+        id: 1,
+        name: "spiderman"
+      }
+      2: {
+        id: 2,
+        name: "MarkIII"
+      }
+      3: {
+        id: 3,
+        name: "Jarvis"
+      }
+      4: {
+        id: 4,
+        name: "Failures"
+      }
+      5: {
+        id: 5,
+        name: "super secret"
+      }
+    },
+
+    tagings: {
+      1: {
+        id: 1,
+        tagId: 1,
+        noteId: 1
+      }
+      2: {
+        id: 2,
+        tagId: 1,
+        noteId: 5,
+      }
+      3: {
+        id: 3,
+        tagId: 2,
+        noteId: 2,
+      }
+      4: {
+        id: 4,
+        tagId: 2,
+        noteId: 3,
+      }
+      5: {
+        id: 5,
+        tagId: 2,
+        noteId: 4,
+      }
+      6: {
+        id: 6,
+        tagId: 3,
+        noteId: 4,
+      }
+      7: {
+        id: 7,
+        tagId: 4,
+        noteId: 2,
+      }
+      8: {
+        id: 8,
+        tagId: 4,
+        noteId: 3,
+      }
+      9: {
+        id: 9,
+        tagId: 5,
+        noteId: 6,
+      }
+    },
+  
+
   ui: {
-    loading: true/false
+    navBar: true/false,
+    notesBar: true/false,
+    notebooksBar: true/false,
+    tagsBar: true/false
   },
+
+  session: { currentUserId: 1 },
+
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    login: ["Incorrect username/password. Please try again."],
+    notes: ["Title can't be blank."],
+    notebooks: ["Notebook must have title."],
+    tags: ["Tag name can't be blank."]
+  }
 }
