@@ -3,7 +3,7 @@
 {
    entities: {
 
-      users: {
+      currentUser: {
       },
 
       notes: {
