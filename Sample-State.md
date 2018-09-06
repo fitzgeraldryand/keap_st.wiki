@@ -17,46 +17,52 @@
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: [1,2]
+            img_ids: [1,2],
+            label_ids: [1,2]
          },
          2: {
             id: 2,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: [1]
+            img_ids: [1,2],
+            label_ids: [1,2]
          },
          3: {
             id: 3,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: []
+            img_ids: [1,2],
+            label_ids: [1,2]
          },
          4: {
             id: 4,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: []
+            img_ids: [1,2],
+            label_ids: [1,2]
          },
          5: {
             id: 5,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: [1]
+            img_ids: [1,2],
+            label_ids: [1,2]
          },
          6: {
             id: 6,
             title: Note,
             body: "<p>ABCDEF<span style="background-color: yellow; color: black;">GHIJKLMNOP</span></p>",
             updated_at: Wed Sept 05 2018 19:00:00 GMT-0500 (Eastern Standard Time),
-            img_ids: []
+            img_ids: [1,2],
+            label_ids: [1,2]
          }
       },
 
-      tags: {
+      labels: {
          1: {
             id: 1,
             name: "cool"
@@ -66,28 +72,28 @@
             name: "awesome"
          }
 
-      taggings: {
+      labellings: {
          1: {
             id: 1,
-            tag_id: 1,
+            labelId: 1,
             noteId: 1
          },
 
          2: {
             id: 2,
-            tagId: 1,
+            labelId: 1,
             noteId: 5
          },
 
          3: {
             id: 3,
-            tagId: 2,
+            labelId: 2,
             noteId: 2
           },
       
          4: {
             id: 4,
-            tagId: 2,
+            labelId: 2,
             noteId: 3
          }
       },
@@ -130,7 +136,7 @@
       errors: {
          login: ["Incorrect username/password. Please try again."],
          notes: ["Title can't be blank."],
-         tags: ["Tag name can't be blank."]
+         labels: ["Label name can't be blank."]
       }
    }
 }
