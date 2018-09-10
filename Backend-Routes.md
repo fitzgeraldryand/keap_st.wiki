@@ -40,10 +40,10 @@
 
 `POST /api/notes/:note_id/labels` - labels a note
 
-`DELETE /api/notes/:note_id/labels` - removes label from note
+`DELETE /api/notes/:note_id/labels/:label_id` - removes label from note
 
 ### `Images`
 
 `POST /api/notes/:note_id/images` - adds image to note
 
-`DELETE /api/notes/:note_id/images` - removes image from note
+`DELETE /api/notes/:note_id/images/:image_id` - removes image from note
