@@ -25,12 +25,12 @@ The remaining routes, defined in App, render components between NavBar, SideBar,
   * NoteIndex
   * NoteIndexItem
   * NewNote
-* /notes/:note_id/edit
-  * NoteEdit
 * /labels/:label_id
   * NoteIndex
   * NoteIndexItem
   * NewNote
+* /notes/:note_id/edit
+  * NoteEdit
 * /search
   * AttributesIndex
   * AttributesIndexItem
