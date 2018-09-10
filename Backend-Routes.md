@@ -30,6 +30,14 @@
 
 ### `Labels`
 
+`GET /api/labels` - gets all labels
+
+`POST /api/labels` - creates a label
+
+`DELETE /api/labels` - deletes a label
+
+### `Labellings`
+
 `POST /api/notes/:note_id/labels` - labels a note
 
 `DELETE /api/notes/:note_id/labels` - removes label from note
