@@ -5,3 +5,4 @@
 * Bonus: Pinning, rearranging
 * Bonus: Collaborators
 * Bonus: Note Drawing
+* Bonus: Notifications
