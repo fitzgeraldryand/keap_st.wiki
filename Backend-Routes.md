@@ -38,12 +38,12 @@
 
 ### `Labellings`
 
-`POST /api/notes/:note_id/labels` - labels a note
+`POST /api/labellings` - labels a note (pass label id and note id in params)
 
-`DELETE /api/notes/:note_id/labels/:label_id` - removes label from note
+`DELETE /api/labellings - custom route: removes label from note (pass label id and note id in params)
 
 ### `Images`
 
 `POST /api/notes/:note_id/images` - adds image to note
 
-`DELETE /api/notes/:note_id/images/:image_id` - removes image from note
+`DELETE /api/images/:image_id` - removes image from note
