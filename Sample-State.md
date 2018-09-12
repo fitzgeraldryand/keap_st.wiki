@@ -64,62 +64,26 @@
       labels: {
          1: {
             id: 1,
-            name: "cool"
+            name: "cool",
+            note_ids: [1,2,3,5]
          },
          2: {
             id: 2,
             name: "awesome"
          }
-
-      labellings: {
-         1: {
-            id: 1,
-            labelId: 1,
-            noteId: 1
-         },
-
-         2: {
-            id: 2,
-            labelId: 1,
-            noteId: 5
-         },
-
-         3: {
-            id: 3,
-            labelId: 2,
-            noteId: 2
-          },
-      
-         4: {
-            id: 4,
-            labelId: 2,
-            noteId: 3
-         }
-      },
+      }
 
       images: {
          1: {
             id: 1,
-            url: "jpeg.jpeg"
+            url: "jpeg.jpeg",
+            note_ids: [1,2,3,4,5]
          },
          2: {
             id: 2,
-            url: "jpeg.jpeg"
+            url: "jpeg.jpeg",
+            note_ids: [1,2,3,4,5] 
          },
-
-      imagings: {
-         1: {
-            id: 1,
-            imageId: 1,
-            noteId: 1,
-         },
-
-         2: {
-            id: 2,
-            imageId: 2,
-            noteId: 1
-         }
-      },
 
       ui: {
          saving: true/false,
