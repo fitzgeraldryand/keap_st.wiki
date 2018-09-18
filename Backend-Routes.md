@@ -40,7 +40,7 @@
 
 `POST /api/labellings` - labels a note (pass label id and note id in params)
 
-`DELETE /api/labellings - custom route: removes label from note (pass label id and note id in params)
+`DELETE /api/labellings` - custom route: removes label from note (pass label id and note id in params)
 
 ### `Images`
 
